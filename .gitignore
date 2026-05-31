@@ -3,15 +3,39 @@
 Thumbs.db
 .idea/
 *.iml
+*.iws
+*.ipr
 *.stackdump
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+bin/
 
 # Claude Code local settings
 .claude/settings.local.json
 
-# Build
+# Java / build artifacts
 target/
 build/
+out/
 *.class
+*.jar
+*.war
+*.log
+hs_err_pid*
+HELP.md
+
+# Gradle
+.gradle/
+# wrapper는 추적해야 하므로 예외(jar/properties는 커밋)
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Maven (혹시 Maven 선택 시)
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
 
 # Secrets / local
 *.env
