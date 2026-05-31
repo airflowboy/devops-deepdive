@@ -1,0 +1,23 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+*.stackdump
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Build
+target/
+build/
+*.class
+
+# Secrets / local
+*.env
+.env*
+*.tfstate
+*.tfstate.*
+.terraform/
+*.pem
+kubeconfig*
